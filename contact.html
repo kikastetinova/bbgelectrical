@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | BBG Electrical</title>
+<meta name="description" content="Residential, commercial and smart home electrical services from BBG Electrical, including switchboards, lighting, data cabling, security cameras and fault finding.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  /* Critical CSS: keep the mobile menu hidden until the main stylesheet has
+     loaded, and never show it at the desktop breakpoint (see _header.scss). */
+  .nav-overlay:not(.is-open) { visibility: hidden; }
+  @media (min-width: 1200px) { .nav-overlay { display: none; } }
+</style>
+</head>
+<body class="page-contact" data-header="solid">
+
+<a href="#main" class="visually-hidden">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container flex items-center justify-between">
+    <a href="/" class="logo flex items-center">
+      <img src="/assets/img/logo.png" alt="BBG Electrical">
+    </a>
+    <nav class="main-nav" aria-label="Main menu">
+      <ul class="main-nav__list flex items-center">
+        <li><a href="/services">Services</a></li>
+        <li><a href="/projects">Projects</a></li>
+        <li><a href="/about-us">About Us</a></li>
+        <li><a href="/contact" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="tel:+61413281359" class="header-phone">0413 681 506</a>
+    <button class="hamburger inline-flex flex-col items-center justify-center" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="nav-overlay flex items-center justify-center" id="navOverlay">
+  <div class="nav-overlay__top flex items-center justify-end">
+    <button class="nav-close inline-flex items-center justify-center" id="navClose" type="button" aria-label="Close menu">
+      <!-- Lucide "x" icon (ISC licence) -->
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+  <div class="container flex flex-col items-start">
+    <div class="nav-overlay__links flex flex-col">
+      <a href="/">Home</a>
+      <a href="/about-us">About</a>
+      <a href="/services" aria-current="page">Services</a>
+      <a href="/projects">Projects</a>
+      <a href="/contact">Contact</a>
+    </div>
+    <div class="nav-overlay__meta flex flex-wrap gap-12">
+      <div>
+        <strong>Phone</strong>
+        <a href="tel:+61413281359">0413 681 506</a>
+      </div>
+      <div>
+        <strong>Email</strong>
+        <a href="mailto:info@bbgelectrical.com.au">info@bbgelectrical.com.au</a>
+      </div>
+      <div>
+        <strong>Follow</strong>
+        Facebook · Instagram · LinkedIn
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="section page-top section--accent">
+    <div class="container">
+      <div class="projects-head text-center">
+        <h1 class="heading-lg text-dark!">Contact Us</h1>
+        <p class="mt-8!">Get in touch with us today to discuss your electrical project. <br/>We're here to help bring your vision to life.</p>
+      </div>
+      <div class="projects-head text-center">
+        <p><a href="tel:+61413281359">0413 681 506</a></p>
+        <p><a href="mailto:info@bbgelectrical.com.au">info@bbgelectrical.com.au</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="flex justify-between">
+      <ul class="flex gap-4 relative top-[0.75rem]">
+        <li class="footer-brand">
+          <img src="/assets/img/logo.png" alt="BBG Electrical">
+        </li>
+        <li><a href="tel:+61413281359">0413 681 506</a></li>
+        <li><a href="mailto:info@bbgelectrical.com.au">info@bbgelectrical.com.au</a></li>
+      </ul>
+      <div class="footer-social flex items-center">
+        <a class="icon-circle inline-flex items-center justify-center" href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 8h2V5h-2a4 4 0 00-4 4v2H9v3h2v7h3v-7h2.5l.5-3H14V9a1 1 0 011-1z"/></svg>
+        </a>
+        <a class="icon-circle inline-flex items-center justify-center" href="https://www.instagram.com/bbg_electrical/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+        </a>
+        <a class="icon-circle inline-flex items-center justify-center" href="#" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-4.5a2.5 2.5 0 015 0V17M11 10v7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    
+
+    <div class="footer-note flex flex-wrap justify-between gap-3">
+      <span>Copyright &copy; <span id="year"></span> BBG Electrical. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
