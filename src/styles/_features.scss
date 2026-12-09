@@ -43,7 +43,14 @@
 .feature-card__media {
   height: 52ch;
   overflow: hidden;
+  width: 88vw;
   // border-radius: $radius-md;
+}
+
+@media (min-width: 1200px) {
+  .feature-card__media {
+    width: 100%;
+  }
 }
 
 .feature-card__media img {
