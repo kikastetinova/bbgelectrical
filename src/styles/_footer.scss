@@ -76,3 +76,42 @@
   margin-top: 1.5rem;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
+
+// Mobile: one column — logo, phone, email, then the social icons in a row.
+// Desktop (above 640px) keeps the single-row layout above.
+@media (max-width: 640px) {
+  // Equal 0.5rem gaps between all rows (logo, phone, email, icons).
+  .footer-main {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .footer-contact {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    top: 0; // cancels the desktop top-[0.75rem] offset
+  }
+
+  // Left-align every row: drop the base li indent and the logo's margin.
+  .footer-contact li {
+    padding-left: 0;
+  }
+
+  .footer-brand img {
+    margin-bottom: 0;
+  }
+
+  // 44px-tall touch targets for the phone and email links.
+  .footer-contact a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  // Icons stay on one row; they're 52px circles already.
+  .footer-social {
+    flex-wrap: nowrap;
+  }
+}
