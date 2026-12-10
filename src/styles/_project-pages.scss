@@ -25,10 +25,10 @@
   margin-top: 1.1rem;
 }
 
-// Short description below the title (homepage puts .project-card__category
-// above the title). Keeps its font and colour, with the small title-to-
-// category spacing the homepage uses (0.2rem) instead of 1.1rem.
-.page-projects .project-card__title + .project-card__category {
+// Short description above the title, as on the homepage cards: the
+// description keeps its 1.1rem gap from the image, and the title follows it
+// with the homepage's small 0.2rem spacing.
+.page-projects .project-card__category + .project-card__title {
   margin-top: 0.2rem;
 }
 
