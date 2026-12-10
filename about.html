@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | BBG Electrical</title>
+<meta name="description" content="About BBG Electrical, residential and commercial electrical contractors based in Matraville, Sydney: our approach, values and the manufacturers we work with.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  /* Critical CSS: keep the mobile menu hidden until the main stylesheet has
+     loaded, and never show it at the desktop breakpoint (see _header.scss). */
+  .nav-overlay:not(.is-open) { visibility: hidden; }
+  @media (min-width: 1200px) { .nav-overlay { display: none; } }
+</style>
+</head>
+<body class="page-about" data-header="solid">
+
+<a href="#main" class="visually-hidden">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container flex items-center justify-between">
+    <a href="/" class="logo flex items-center">
+      <img src="/assets/img/logo.png" alt="BBG Electrical">
+    </a>
+    <nav class="main-nav" aria-label="Main menu">
+      <ul class="main-nav__list flex items-center">
+        <li><a href="/services">Services</a></li>
+        <li><a href="/projects">Projects</a></li>
+        <li><a href="/about.html" aria-current="page">About Us</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="tel:+61413681506" class="header-phone">0413 681 506</a>
+    <button class="hamburger inline-flex flex-col items-center justify-center" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav class="nav-overlay flex items-center justify-center" id="navOverlay">
+  <div class="nav-overlay__top flex items-center justify-end">
+    <button class="nav-close inline-flex items-center justify-center" id="navClose" type="button" aria-label="Close menu">
+      <!-- Lucide "x" icon (ISC licence) -->
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+  <div class="container flex flex-col items-start">
+    <div class="nav-overlay__links flex flex-col">
+      <a href="/">Home</a>
+      <a href="/about.html" aria-current="page">About</a>
+      <a href="/services">Services</a>
+      <a href="/projects">Projects</a>
+      <a href="/contact.html">Contact</a>
+    </div>
+    <div class="nav-overlay__meta flex flex-wrap gap-12">
+      <div>
+        <strong>Phone</strong>
+        <a href="tel:+61413681506">0413 681 506</a>
+      </div>
+      <div>
+        <strong>Email</strong>
+        <a href="mailto:info@bbgelectrical.com.au">info@bbgelectrical.com.au</a>
+      </div>
+      <div>
+        <strong>Follow</strong>
+        Facebook · Instagram · LinkedIn
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- COMPANY INTRODUCTION
+       Mobile: title, image, text, button (source order). From lg (1200px) the
+       image spans the right column and the button sits at the bottom left. -->
+  <section class="section page-top" aria-labelledby="about-title">
+    <div class="container">
+      <div class="grid grid-cols-1 lg:grid-cols-2 lg:grid-rows-[auto_auto_1fr] lg:gap-x-16">
+        <h1 class="heading-md mb-6! lg:mb-2! lg:col-start-1" id="about-title">Lorem ipsum dolor sit amet</h1>
+        <!-- Wrapper keeps .feature-card the first child, which gives it the
+             homepage feature image's rounded top-right corner. -->
+        <div class="mb-8! lg:mb-0! lg:col-start-2 lg:row-start-1 lg:row-span-3">
+          <div class="feature-card">
+            <div class="feature-card__media"><img src="/assets/img/projects/project-pain-and-dicson-offices2.jpg" alt="Office reception with a white desk, feature lighting and a green plant wall"></div>
+          </div>
+        </div>
+        <p class="lg:col-start-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus, nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit, etiam tempor. Ut ullamcorper, ligula eu tempor congue, eros est euismod turpis, id tincidunt sapien risus a quam.</p>
+        <div class="btn-row flex flex-wrap gap-4 lg:col-start-1 lg:self-end">
+          <a href="/contact.html" class="btn btn--dark inline-flex items-center">
+            Get in Touch
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPANY VALUES + INDUSTRY PARTNERS (service-row component from services.html) -->
+  <section class="service-row container" aria-labelledby="values-title">
+    <div class="service-row__grid">
+      <div class="service-row__text service-row__panel">
+        <h2 class="visually-hidden" id="values-title">Our values</h2>
+        <ul class="service-row__list">
+            <li class="service-row__item">
+              <h3 class="heading-md mb-2!">Details Matter</h3>
+              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </li>
+            <li class="service-row__item">
+              <h3 class="heading-md mb-2!">Efficiency</h3>
+              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </li>
+            <li class="service-row__item">
+              <h3 class="heading-md mb-2!">Transparent Pricing</h3>
+              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </li>
+            <li class="service-row__item">
+              <h3 class="heading-md mb-2!">High Standards</h3>
+              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </li>
+            <li class="service-row__item">
+              <h3 class="heading-md mb-2!">Credibility</h3>
+              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </li>
+            <li class="service-row__item">
+              <h3 class="heading-md mb-2!">Design Guidance</h3>
+              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </li>
+        </ul>
+      </div>
+      <!-- Industry partners: placeholder logos. To replace one, change the img
+           src and alt; each logo is scaled to fit and centred in its cell. -->
+      <div>
+        <h2 class="visually-hidden">Brands we work with</h2>
+        <ul class="grid grid-cols-2 gap-8">
+          <li class="flex items-center justify-center aspect-[3/2] p-6!"><img class="h-14 w-auto max-w-full object-contain" src="/assets/img/brands/abb.svg" alt="ABB logo"></li>
+          <li class="flex items-center justify-center aspect-[3/2] p-6!"><img class="h-14 w-auto max-w-full object-contain" src="/assets/img/brands/schneider-electric.svg" alt="Schneider Electric logo"></li>
+          <li class="flex items-center justify-center aspect-[3/2] p-6!"><img class="h-14 w-auto max-w-full object-contain" src="/assets/img/brands/hager.svg" alt="Hager logo"></li>
+          <li class="flex items-center justify-center aspect-[3/2] p-6!"><img class="h-14 w-auto max-w-full object-contain" src="/assets/img/brands/legrand.svg" alt="Legrand logo"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main flex justify-between">
+      <ul class="footer-contact flex gap-4 relative top-[0.75rem]">
+        <li class="footer-brand">
+          <img src="/assets/img/logo.png" alt="BBG Electrical">
+        </li>
+        <li><a href="tel:+61413681506" aria-label="Call BBG Electrical on 0413 681 506">0413 681 506</a></li>
+        <li><a href="mailto:info@bbgelectrical.com.au" aria-label="Email BBG Electrical at info@bbgelectrical.com.au">info@bbgelectrical.com.au</a></li>
+      </ul>
+      <div class="footer-social flex items-center">
+        <a class="icon-circle inline-flex items-center justify-center" href="https://www.instagram.com/bbg_electrical/" target="_blank" rel="noopener" aria-label="BBG Electrical on Instagram (opens in a new tab)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-note flex flex-wrap justify-between gap-3">
+      <span>Copyright &copy; <span id="year"></span> BBG Electrical. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

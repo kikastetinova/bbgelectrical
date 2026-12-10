@@ -15,9 +15,10 @@ body.page-contact {
 // Title area below the fixed header: same top padding as the project pages
 // (.page-banner value). The heading's own spacing (.projects-head margin)
 // leads into the first service section, which starts without top padding.
-// The Contact page reuses the same black hero spacing.
+// The Contact and About pages reuse the same top spacing.
 .page-services .page-top,
-.page-contact .page-top {
+.page-contact .page-top,
+.page-about .page-top {
   padding-top: clamp(9rem, 16vw, 14rem);
   padding-bottom: 3rem;
 }
