@@ -5,16 +5,19 @@
 // from existing rules where noted.
 // ---------------------------------------------
 
-// Pure white page background on this page only (other pages keep $color-bg).
-// The "Our Electrical Services" list keeps its .section--accent band.
-body.page-services {
+// Pure white page background on this page and the Contact page (other pages
+// keep $color-bg). The "Our Electrical Services" list keeps its accent band.
+body.page-services,
+body.page-contact {
   background: $color-white;
 }
 
 // Title area below the fixed header: same top padding as the project pages
 // (.page-banner value). The heading's own spacing (.projects-head margin)
 // leads into the first service section, which starts without top padding.
-.page-services .page-top {
+// The Contact page reuses the same black hero spacing.
+.page-services .page-top,
+.page-contact .page-top {
   padding-top: clamp(9rem, 16vw, 14rem);
   padding-bottom: 3rem;
 }

@@ -42,6 +42,7 @@ export default defineConfig({
         main: resolve(import.meta.dirname, "index.html"),
         projects: resolve(import.meta.dirname, "projects.html"),
         services: resolve(import.meta.dirname, "services.html"),
+        contact: resolve(import.meta.dirname, "contact.html"),
         projectNewBuildMatraville: resolve(import.meta.dirname, "projects/new-build-matraville.html"),
       },
     },
