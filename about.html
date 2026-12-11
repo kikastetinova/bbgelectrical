@@ -79,7 +79,7 @@
   <section class="section page-top" aria-labelledby="about-title">
     <div class="container">
       <div class="grid grid-cols-1 lg:grid-cols-2 lg:grid-rows-[auto_auto_1fr] lg:gap-x-16">
-        <h1 class="heading-md mb-6! lg:mb-2! lg:col-start-1" id="about-title">About our company</h1>
+        <h1 class="heading-lg mb-6! lg:mb-2! lg:col-start-1" id="about-title">About our company</h1>
         <!-- Wrapper keeps .feature-card the first child, which gives it the
              homepage feature image's rounded top-right corner. -->
         <div class="mb-8! lg:mb-0! lg:col-start-2 lg:row-start-1 lg:row-span-3">
@@ -100,47 +100,34 @@
 
   <!-- COMPANY VALUES + INDUSTRY PARTNERS (service-row component from services.html) -->
   <section class="service-row container" aria-labelledby="values-title">
-    <div class="service-row__grid">
-      <div class="service-row__text service-row__panel">
-        <h2 class="visually-hidden" id="values-title">Our values</h2>
-        <ul class="service-row__list">
-            <li class="service-row__item">
-              <h3 class="heading-md mb-2!">Details Matter</h3>
-              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-            </li>
-            <li class="service-row__item">
-              <h3 class="heading-md mb-2!">Efficiency</h3>
-              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-            </li>
-            <li class="service-row__item">
-              <h3 class="heading-md mb-2!">Transparent Pricing</h3>
-              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-            </li>
-            <li class="service-row__item">
-              <h3 class="heading-md mb-2!">High Standards</h3>
-              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-            </li>
-            <li class="service-row__item">
-              <h3 class="heading-md mb-2!">Credibility</h3>
-              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-            </li>
-            <li class="service-row__item">
-              <h3 class="heading-md mb-2!">Design Guidance</h3>
-              <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-            </li>
-        </ul>
-      </div>
-      <!-- Industry partners: placeholder logos. To replace one, change the img
-           src and alt; each logo is scaled to fit and centred in its cell. -->
-      <div>
-        <h2 class="visually-hidden">Brands we work with</h2>
-        <ul class="grid grid-cols-2 gap-8">
-          <li class="flex items-center justify-center aspect-[3/2] p-6!"><img class="h-14 w-auto max-w-full object-contain" src="/assets/img/brands/abb.svg" alt="ABB logo"></li>
-          <li class="flex items-center justify-center aspect-[3/2] p-6!"><img class="h-14 w-auto max-w-full object-contain" src="/assets/img/brands/schneider-electric.svg" alt="Schneider Electric logo"></li>
-          <li class="flex items-center justify-center aspect-[3/2] p-6!"><img class="h-14 w-auto max-w-full object-contain" src="/assets/img/brands/hager.svg" alt="Hager logo"></li>
-          <li class="flex items-center justify-center aspect-[3/2] p-6!"><img class="h-14 w-auto max-w-full object-contain" src="/assets/img/brands/legrand.svg" alt="Legrand logo"></li>
-        </ul>
-      </div>
+    <div class="section">
+      <h2 class="visually-hidden" id="values-title">Our values</h2>
+      <ul class="feature-grid mt-0!">
+          <li>
+            <h3 class="heading-md mb-2!">Details Matter</h3>
+            <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          </li>
+          <li>
+            <h3 class="heading-md mb-2!">Efficiency</h3>
+            <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          </li>
+          <li>
+            <h3 class="heading-md mb-2!">Transparent Pricing</h3>
+            <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          </li>
+          <li>
+            <h3 class="heading-md mb-2!">High Standards</h3>
+            <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          </li>
+          <li>
+            <h3 class="heading-md mb-2!">Credibility</h3>
+            <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          </li>
+          <li>
+            <h3 class="heading-md mb-2!">Design Guidance</h3>
+            <p class="service-row__body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          </li>
+      </ul>
     </div>
   </section>
 
